@@ -26,17 +26,17 @@
     },
     {
       "source": "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/ru_configs.txt",
-      "valid": 70,
-      "added": 59,
+      "valid": 38,
+      "added": 0,
       "ok": true
     }
   ],
-  "input_unique_configurations": 270,
-  "input_unique_endpoints_host_port": 70,
-  "main_configurations": 158,
-  "main_unique_endpoints_host_port": 70,
-  "tcp_endpoints_reachable_from_github": 67,
-  "tcp_endpoints_tested_from_github": 70,
-  "tcp_configs": 151,
+  "input_unique_configurations": 211,
+  "input_unique_endpoints_host_port": 62,
+  "main_configurations": 135,
+  "main_unique_endpoints_host_port": 62,
+  "tcp_endpoints_reachable_from_github": 58,
+  "tcp_endpoints_tested_from_github": 62,
+  "tcp_configs": 130,
   "note": "TCP success from GitHub is not a VLESS/Reality check and does not imply connectivity from mobile networks in Russia"
 }
