@@ -35,8 +35,8 @@
   "input_unique_endpoints_host_port": 161,
   "main_configurations": 350,
   "main_unique_endpoints_host_port": 111,
-  "tcp_endpoints_reachable_from_github": 94,
+  "tcp_endpoints_reachable_from_github": 93,
   "tcp_endpoints_tested_from_github": 111,
-  "tcp_configs": 314,
+  "tcp_configs": 310,
   "note": "TCP success from GitHub is not a VLESS/Reality check and does not imply connectivity from mobile networks in Russia"
 }
