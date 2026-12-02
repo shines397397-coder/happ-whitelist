@@ -2,8 +2,8 @@
   "sources": [
     {
       "source": "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt",
-      "valid": 136,
-      "added": 136,
+      "valid": 144,
+      "added": 144,
       "ok": true
     },
     {
@@ -31,12 +31,12 @@
       "ok": true
     }
   ],
-  "input_unique_configurations": 1177,
-  "input_unique_endpoints_host_port": 219,
+  "input_unique_configurations": 1185,
+  "input_unique_endpoints_host_port": 225,
   "main_configurations": 350,
-  "main_unique_endpoints_host_port": 121,
-  "tcp_endpoints_reachable_from_github": 102,
-  "tcp_endpoints_tested_from_github": 121,
-  "tcp_configs": 309,
+  "main_unique_endpoints_host_port": 126,
+  "tcp_endpoints_reachable_from_github": 105,
+  "tcp_endpoints_tested_from_github": 126,
+  "tcp_configs": 300,
   "note": "TCP success from GitHub is not a VLESS/Reality check and does not imply connectivity from mobile networks in Russia"
 }
