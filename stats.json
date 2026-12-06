@@ -20,8 +20,8 @@
     },
     {
       "source": "https://raw.githubusercontent.com/hussaroff/lte-universal-checked/main/whitelist.txt",
-      "valid": 65,
-      "added": 36,
+      "valid": 70,
+      "added": 39,
       "ok": true
     },
     {
@@ -31,12 +31,12 @@
       "ok": true
     }
   ],
-  "input_unique_configurations": 332,
-  "input_unique_endpoints_host_port": 117,
-  "main_configurations": 264,
-  "main_unique_endpoints_host_port": 117,
-  "tcp_endpoints_reachable_from_github": 111,
-  "tcp_endpoints_tested_from_github": 117,
-  "tcp_configs": 249,
+  "input_unique_configurations": 335,
+  "input_unique_endpoints_host_port": 111,
+  "main_configurations": 259,
+  "main_unique_endpoints_host_port": 111,
+  "tcp_endpoints_reachable_from_github": 101,
+  "tcp_endpoints_tested_from_github": 111,
+  "tcp_configs": 234,
   "note": "TCP success from GitHub is not a VLESS/Reality check and does not imply connectivity from mobile networks in Russia"
 }
